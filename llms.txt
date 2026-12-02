@@ -1,6 +1,6 @@
 # 올케어24 누수 Q&A 허브
 
-> 소비자 누수 질문 1,000개와 AI 프롬프트 30개, 서울·경기·인천 69개 지역 법정동 1331곳 안내. 운영: 올케어24(대표 장철주, 사업자등록번호 398-51-01117, 본점 서울특별시 관악구 봉천동, 상담 010-6473-5120, https://allcare-24.com/).
+> 소비자 누수 질문 1,000개와 AI 프롬프트 30개, 서울·경기·인천 69개 지역 법정동 1369곳 안내. 운영: 올케어24(대표 장철주, 사업자등록번호 398-51-01117, 본점 서울특별시 관악구 봉천동, 상담 010-6473-5120, https://allcare-24.com/).
 
 ## 서비스 기준
 - 정밀 누수탐지 20만 원 / 출장비 0원 / 누수 원인 미발견 시 탐지비 0원 / 수리 후 2년 무상 A/S
@@ -22,7 +22,7 @@
 - [광진구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/gwangjin/): 법정동 7곳, 질문 10개
 - [동대문구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/dongdaemun/): 법정동 10곳, 질문 11개
 - [중랑구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/jungnang/): 법정동 6곳, 질문 11개
-- [성북구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/seongbuk/): 법정동 39곳, 질문 18개
+- [성북구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/seongbuk/): 법정동 39곳, 질문 17개
 - [강북구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/gangbuk/): 법정동 4곳, 질문 11개
 - [도봉구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/dobong/): 법정동 4곳, 질문 9개
 - [노원구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/nowon/): 법정동 5곳, 질문 10개
@@ -33,7 +33,7 @@
 - [강서구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/gangseo/): 법정동 13곳, 질문 11개
 - [구로구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/guro/): 법정동 10곳, 질문 11개
 - [금천구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/geumcheon/): 법정동 3곳, 질문 10개
-- [영등포구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/yeongdeungpo/): 법정동 34곳, 질문 17개
+- [영등포구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/yeongdeungpo/): 법정동 34곳, 질문 16개
 - [동작구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/dongjak/): 법정동 9곳, 질문 11개
 - [관악구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/gwanak/): 법정동 3곳, 질문 10개
 - [서초구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/seocho/): 법정동 10곳, 질문 11개
@@ -42,14 +42,14 @@
 - [강동구 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/gangdong/): 법정동 9곳, 질문 12개
 - [수원시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/suwon/): 법정동 56곳, 질문 24개
 - [성남시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/seongnam/): 법정동 26곳, 질문 13개
-- [고양시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/goyang/): 법정동 32곳, 질문 16개
+- [고양시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/goyang/): 법정동 32곳, 질문 15개
 - [용인시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/yongin/): 법정동 42곳, 질문 19개
 - [부천시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/bucheon/): 법정동 24곳, 질문 12개
-- [안산시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/ansan/): 법정동 30곳, 질문 15개
+- [안산시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/ansan/): 법정동 30곳, 질문 14개
 - [안양시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/anyang/): 법정동 7곳, 질문 11개
 - [남양주시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/namyangju/): 법정동 20곳, 질문 11개
-- [화성시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/hwaseong/): 법정동 0곳, 질문 10개
-- [평택시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/pyeongtaek/): 법정동 37곳, 질문 17개
+- [화성시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/hwaseong/): 법정동 38곳, 질문 17개
+- [평택시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/pyeongtaek/): 법정동 37곳, 질문 16개
 - [의정부시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/uijeongbu/): 법정동 13곳, 질문 11개
 - [시흥시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/siheung/): 법정동 31곳, 질문 15개
 - [파주시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/paju/): 법정동 35곳, 질문 16개
@@ -60,11 +60,11 @@
 - [하남시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/hanam/): 법정동 24곳, 질문 12개
 - [오산시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/osan/): 법정동 24곳, 질문 12개
 - [이천시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/icheon/): 법정동 25곳, 질문 12개
-- [안성시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/anseong/): 법정동 45곳, 질문 21개
+- [안성시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/anseong/): 법정동 45곳, 질문 20개
 - [구리시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/guri/): 법정동 7곳, 질문 10개
 - [포천시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/pocheon/): 법정동 18곳, 질문 10개
 - [의왕시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/uiwang/): 법정동 11곳, 질문 10개
-- [여주시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/yeoju/): 법정동 32곳, 질문 16개
+- [여주시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/yeoju/): 법정동 32곳, 질문 15개
 - [양주시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/yangju/): 법정동 22곳, 질문 11개
 - [동두천시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/dongducheon/): 법정동 12곳, 질문 10개
 - [과천시 누수 Q&A](https://jcnk153.github.io/allcare24-leak-qa/region/gwachon/): 법정동 10곳, 질문 10개

@@ -7486,22 +7486,6 @@
   "id": "Q0475",
   "category": "region",
   "category_name": "지역·동별",
-  "region_slug": "seongbuk",
-  "region_name": "성북구",
-  "dong": "동선동3가",
-  "question": "동선동3가에서 30분 내 출동이 되나요?",
-  "ai_prompt": "동선동3가에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "동선동3가은 서울·경기·인천 1군 권역으로 접수 후 30분 내 기사 출발을 기준으로 안내합니다. 도착 시간은 교통과 현장 위치에 따라 달라집니다.",
-  "keywords": [
-   "동선동3가 누수",
-   "동선동3가 누수탐지",
-   "성북구 동선동3가"
-  ]
- },
- {
-  "id": "Q0476",
-  "category": "region",
-  "category_name": "지역·동별",
   "region_slug": "gangbuk",
   "region_name": "강북구",
   "dong": "수유동",
@@ -7515,7 +7499,7 @@
   ]
  },
  {
-  "id": "Q0477",
+  "id": "Q0476",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangbuk",
@@ -7531,7 +7515,7 @@
   ]
  },
  {
-  "id": "Q0478",
+  "id": "Q0477",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangbuk",
@@ -7547,7 +7531,7 @@
   ]
  },
  {
-  "id": "Q0479",
+  "id": "Q0478",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangbuk",
@@ -7563,7 +7547,7 @@
   ]
  },
  {
-  "id": "Q0480",
+  "id": "Q0479",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangbuk",
@@ -7579,7 +7563,7 @@
   ]
  },
  {
-  "id": "Q0481",
+  "id": "Q0480",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangbuk",
@@ -7595,7 +7579,7 @@
   ]
  },
  {
-  "id": "Q0482",
+  "id": "Q0481",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dobong",
@@ -7611,7 +7595,7 @@
   ]
  },
  {
-  "id": "Q0483",
+  "id": "Q0482",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dobong",
@@ -7627,7 +7611,7 @@
   ]
  },
  {
-  "id": "Q0484",
+  "id": "Q0483",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dobong",
@@ -7643,7 +7627,7 @@
   ]
  },
  {
-  "id": "Q0485",
+  "id": "Q0484",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dobong",
@@ -7659,7 +7643,7 @@
   ]
  },
  {
-  "id": "Q0486",
+  "id": "Q0485",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "nowon",
@@ -7675,7 +7659,7 @@
   ]
  },
  {
-  "id": "Q0487",
+  "id": "Q0486",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "nowon",
@@ -7691,7 +7675,7 @@
   ]
  },
  {
-  "id": "Q0488",
+  "id": "Q0487",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "nowon",
@@ -7707,7 +7691,7 @@
   ]
  },
  {
-  "id": "Q0489",
+  "id": "Q0488",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "nowon",
@@ -7723,7 +7707,7 @@
   ]
  },
  {
-  "id": "Q0490",
+  "id": "Q0489",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "nowon",
@@ -7739,7 +7723,7 @@
   ]
  },
  {
-  "id": "Q0491",
+  "id": "Q0490",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "eunpyeong",
@@ -7755,7 +7739,7 @@
   ]
  },
  {
-  "id": "Q0492",
+  "id": "Q0491",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "eunpyeong",
@@ -7771,7 +7755,7 @@
   ]
  },
  {
-  "id": "Q0493",
+  "id": "Q0492",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "eunpyeong",
@@ -7787,7 +7771,7 @@
   ]
  },
  {
-  "id": "Q0494",
+  "id": "Q0493",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "eunpyeong",
@@ -7803,7 +7787,7 @@
   ]
  },
  {
-  "id": "Q0495",
+  "id": "Q0494",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "eunpyeong",
@@ -7819,7 +7803,7 @@
   ]
  },
  {
-  "id": "Q0496",
+  "id": "Q0495",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "eunpyeong",
@@ -7835,7 +7819,7 @@
   ]
  },
  {
-  "id": "Q0497",
+  "id": "Q0496",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seodaemun",
@@ -7851,7 +7835,7 @@
   ]
  },
  {
-  "id": "Q0498",
+  "id": "Q0497",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seodaemun",
@@ -7867,7 +7851,7 @@
   ]
  },
  {
-  "id": "Q0499",
+  "id": "Q0498",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seodaemun",
@@ -7883,7 +7867,7 @@
   ]
  },
  {
-  "id": "Q0500",
+  "id": "Q0499",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seodaemun",
@@ -7899,7 +7883,7 @@
   ]
  },
  {
-  "id": "Q0501",
+  "id": "Q0500",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seodaemun",
@@ -7915,7 +7899,7 @@
   ]
  },
  {
-  "id": "Q0502",
+  "id": "Q0501",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seodaemun",
@@ -7931,7 +7915,7 @@
   ]
  },
  {
-  "id": "Q0503",
+  "id": "Q0502",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -7947,7 +7931,7 @@
   ]
  },
  {
-  "id": "Q0504",
+  "id": "Q0503",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -7963,7 +7947,7 @@
   ]
  },
  {
-  "id": "Q0505",
+  "id": "Q0504",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -7979,7 +7963,7 @@
   ]
  },
  {
-  "id": "Q0506",
+  "id": "Q0505",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -7995,7 +7979,7 @@
   ]
  },
  {
-  "id": "Q0507",
+  "id": "Q0506",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -8011,7 +7995,7 @@
   ]
  },
  {
-  "id": "Q0508",
+  "id": "Q0507",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -8027,7 +8011,7 @@
   ]
  },
  {
-  "id": "Q0509",
+  "id": "Q0508",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -8043,7 +8027,7 @@
   ]
  },
  {
-  "id": "Q0510",
+  "id": "Q0509",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "mapo",
@@ -8059,7 +8043,7 @@
   ]
  },
  {
-  "id": "Q0511",
+  "id": "Q0510",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yangcheon",
@@ -8075,7 +8059,7 @@
   ]
  },
  {
-  "id": "Q0512",
+  "id": "Q0511",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yangcheon",
@@ -8091,7 +8075,7 @@
   ]
  },
  {
-  "id": "Q0513",
+  "id": "Q0512",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yangcheon",
@@ -8107,7 +8091,7 @@
   ]
  },
  {
-  "id": "Q0514",
+  "id": "Q0513",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yangcheon",
@@ -8123,7 +8107,7 @@
   ]
  },
  {
-  "id": "Q0515",
+  "id": "Q0514",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yangcheon",
@@ -8139,7 +8123,7 @@
   ]
  },
  {
-  "id": "Q0516",
+  "id": "Q0515",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangseo",
@@ -8155,7 +8139,7 @@
   ]
  },
  {
-  "id": "Q0517",
+  "id": "Q0516",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangseo",
@@ -8171,7 +8155,7 @@
   ]
  },
  {
-  "id": "Q0518",
+  "id": "Q0517",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangseo",
@@ -8187,7 +8171,7 @@
   ]
  },
  {
-  "id": "Q0519",
+  "id": "Q0518",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangseo",
@@ -8203,7 +8187,7 @@
   ]
  },
  {
-  "id": "Q0520",
+  "id": "Q0519",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangseo",
@@ -8219,7 +8203,7 @@
   ]
  },
  {
-  "id": "Q0521",
+  "id": "Q0520",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangseo",
@@ -8235,7 +8219,7 @@
   ]
  },
  {
-  "id": "Q0522",
+  "id": "Q0521",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guro",
@@ -8251,7 +8235,7 @@
   ]
  },
  {
-  "id": "Q0523",
+  "id": "Q0522",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guro",
@@ -8267,7 +8251,7 @@
   ]
  },
  {
-  "id": "Q0524",
+  "id": "Q0523",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guro",
@@ -8283,7 +8267,7 @@
   ]
  },
  {
-  "id": "Q0525",
+  "id": "Q0524",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guro",
@@ -8299,7 +8283,7 @@
   ]
  },
  {
-  "id": "Q0526",
+  "id": "Q0525",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guro",
@@ -8315,7 +8299,7 @@
   ]
  },
  {
-  "id": "Q0527",
+  "id": "Q0526",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guro",
@@ -8331,7 +8315,7 @@
   ]
  },
  {
-  "id": "Q0528",
+  "id": "Q0527",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "geumcheon",
@@ -8347,7 +8331,7 @@
   ]
  },
  {
-  "id": "Q0529",
+  "id": "Q0528",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "geumcheon",
@@ -8363,7 +8347,7 @@
   ]
  },
  {
-  "id": "Q0530",
+  "id": "Q0529",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "geumcheon",
@@ -8379,7 +8363,7 @@
   ]
  },
  {
-  "id": "Q0531",
+  "id": "Q0530",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "geumcheon",
@@ -8395,7 +8379,7 @@
   ]
  },
  {
-  "id": "Q0532",
+  "id": "Q0531",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "geumcheon",
@@ -8411,7 +8395,7 @@
   ]
  },
  {
-  "id": "Q0533",
+  "id": "Q0532",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8427,7 +8411,7 @@
   ]
  },
  {
-  "id": "Q0534",
+  "id": "Q0533",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8443,7 +8427,7 @@
   ]
  },
  {
-  "id": "Q0535",
+  "id": "Q0534",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8459,7 +8443,7 @@
   ]
  },
  {
-  "id": "Q0536",
+  "id": "Q0535",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8475,7 +8459,7 @@
   ]
  },
  {
-  "id": "Q0537",
+  "id": "Q0536",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8491,7 +8475,7 @@
   ]
  },
  {
-  "id": "Q0538",
+  "id": "Q0537",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8507,7 +8491,7 @@
   ]
  },
  {
-  "id": "Q0539",
+  "id": "Q0538",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8523,7 +8507,7 @@
   ]
  },
  {
-  "id": "Q0540",
+  "id": "Q0539",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8539,7 +8523,7 @@
   ]
  },
  {
-  "id": "Q0541",
+  "id": "Q0540",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8555,7 +8539,7 @@
   ]
  },
  {
-  "id": "Q0542",
+  "id": "Q0541",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8571,7 +8555,7 @@
   ]
  },
  {
-  "id": "Q0543",
+  "id": "Q0542",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeongdeungpo",
@@ -8587,23 +8571,7 @@
   ]
  },
  {
-  "id": "Q0544",
-  "category": "region",
-  "category_name": "지역·동별",
-  "region_slug": "yeongdeungpo",
-  "region_name": "영등포구",
-  "dong": "당산동3가",
-  "question": "당산동3가에서 결로인지 누수인지 확인만 먼저 받을 수 있나요?",
-  "ai_prompt": "당산동3가에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "당산동3가에서 결로와 누수가 헷갈리면 물방울 맺힘 시간대와 물 사용·강우 연동 여부를 먼저 기록하세요. 판단이 어려우면 확인만 먼저 받고 수리는 원인이 확정된 뒤 정하는 편이 안전합니다.",
-  "keywords": [
-   "당산동3가 누수",
-   "당산동3가 누수탐지",
-   "영등포구 당산동3가"
-  ]
- },
- {
-  "id": "Q0545",
+  "id": "Q0543",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dongjak",
@@ -8619,7 +8587,7 @@
   ]
  },
  {
-  "id": "Q0546",
+  "id": "Q0544",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dongjak",
@@ -8635,7 +8603,7 @@
   ]
  },
  {
-  "id": "Q0547",
+  "id": "Q0545",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dongjak",
@@ -8651,7 +8619,7 @@
   ]
  },
  {
-  "id": "Q0548",
+  "id": "Q0546",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dongjak",
@@ -8667,7 +8635,7 @@
   ]
  },
  {
-  "id": "Q0549",
+  "id": "Q0547",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dongjak",
@@ -8683,7 +8651,7 @@
   ]
  },
  {
-  "id": "Q0550",
+  "id": "Q0548",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "dongjak",
@@ -8699,7 +8667,7 @@
   ]
  },
  {
-  "id": "Q0551",
+  "id": "Q0549",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwanak",
@@ -8715,7 +8683,7 @@
   ]
  },
  {
-  "id": "Q0552",
+  "id": "Q0550",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwanak",
@@ -8731,7 +8699,7 @@
   ]
  },
  {
-  "id": "Q0553",
+  "id": "Q0551",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwanak",
@@ -8747,7 +8715,7 @@
   ]
  },
  {
-  "id": "Q0554",
+  "id": "Q0552",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwanak",
@@ -8763,7 +8731,7 @@
   ]
  },
  {
-  "id": "Q0555",
+  "id": "Q0553",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwanak",
@@ -8779,7 +8747,7 @@
   ]
  },
  {
-  "id": "Q0556",
+  "id": "Q0554",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seocho",
@@ -8795,7 +8763,7 @@
   ]
  },
  {
-  "id": "Q0557",
+  "id": "Q0555",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seocho",
@@ -8811,7 +8779,7 @@
   ]
  },
  {
-  "id": "Q0558",
+  "id": "Q0556",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seocho",
@@ -8827,7 +8795,7 @@
   ]
  },
  {
-  "id": "Q0559",
+  "id": "Q0557",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seocho",
@@ -8843,7 +8811,7 @@
   ]
  },
  {
-  "id": "Q0560",
+  "id": "Q0558",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seocho",
@@ -8859,7 +8827,7 @@
   ]
  },
  {
-  "id": "Q0561",
+  "id": "Q0559",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seocho",
@@ -8875,7 +8843,7 @@
   ]
  },
  {
-  "id": "Q0562",
+  "id": "Q0560",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8891,7 +8859,7 @@
   ]
  },
  {
-  "id": "Q0563",
+  "id": "Q0561",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8907,7 +8875,7 @@
   ]
  },
  {
-  "id": "Q0564",
+  "id": "Q0562",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8923,7 +8891,7 @@
   ]
  },
  {
-  "id": "Q0565",
+  "id": "Q0563",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8939,7 +8907,7 @@
   ]
  },
  {
-  "id": "Q0566",
+  "id": "Q0564",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8955,7 +8923,7 @@
   ]
  },
  {
-  "id": "Q0567",
+  "id": "Q0565",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8971,7 +8939,7 @@
   ]
  },
  {
-  "id": "Q0568",
+  "id": "Q0566",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangnam",
@@ -8987,7 +8955,7 @@
   ]
  },
  {
-  "id": "Q0569",
+  "id": "Q0567",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9003,7 +8971,7 @@
   ]
  },
  {
-  "id": "Q0570",
+  "id": "Q0568",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9019,7 +8987,7 @@
   ]
  },
  {
-  "id": "Q0571",
+  "id": "Q0569",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9035,7 +9003,7 @@
   ]
  },
  {
-  "id": "Q0572",
+  "id": "Q0570",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9051,7 +9019,7 @@
   ]
  },
  {
-  "id": "Q0573",
+  "id": "Q0571",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9067,7 +9035,7 @@
   ]
  },
  {
-  "id": "Q0574",
+  "id": "Q0572",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9083,7 +9051,7 @@
   ]
  },
  {
-  "id": "Q0575",
+  "id": "Q0573",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "songpa",
@@ -9099,7 +9067,7 @@
   ]
  },
  {
-  "id": "Q0576",
+  "id": "Q0574",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9115,7 +9083,7 @@
   ]
  },
  {
-  "id": "Q0577",
+  "id": "Q0575",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9131,7 +9099,7 @@
   ]
  },
  {
-  "id": "Q0578",
+  "id": "Q0576",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9147,7 +9115,7 @@
   ]
  },
  {
-  "id": "Q0579",
+  "id": "Q0577",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9163,7 +9131,7 @@
   ]
  },
  {
-  "id": "Q0580",
+  "id": "Q0578",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9179,7 +9147,7 @@
   ]
  },
  {
-  "id": "Q0581",
+  "id": "Q0579",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9195,7 +9163,7 @@
   ]
  },
  {
-  "id": "Q0582",
+  "id": "Q0580",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gangdong",
@@ -9211,7 +9179,7 @@
   ]
  },
  {
-  "id": "Q0583",
+  "id": "Q0581",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9227,7 +9195,7 @@
   ]
  },
  {
-  "id": "Q0584",
+  "id": "Q0582",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9243,7 +9211,7 @@
   ]
  },
  {
-  "id": "Q0585",
+  "id": "Q0583",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9259,7 +9227,7 @@
   ]
  },
  {
-  "id": "Q0586",
+  "id": "Q0584",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9275,7 +9243,7 @@
   ]
  },
  {
-  "id": "Q0587",
+  "id": "Q0585",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9291,7 +9259,7 @@
   ]
  },
  {
-  "id": "Q0588",
+  "id": "Q0586",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9307,7 +9275,7 @@
   ]
  },
  {
-  "id": "Q0589",
+  "id": "Q0587",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9323,7 +9291,7 @@
   ]
  },
  {
-  "id": "Q0590",
+  "id": "Q0588",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9339,7 +9307,7 @@
   ]
  },
  {
-  "id": "Q0591",
+  "id": "Q0589",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9355,7 +9323,7 @@
   ]
  },
  {
-  "id": "Q0592",
+  "id": "Q0590",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9371,7 +9339,7 @@
   ]
  },
  {
-  "id": "Q0593",
+  "id": "Q0591",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9387,7 +9355,7 @@
   ]
  },
  {
-  "id": "Q0594",
+  "id": "Q0592",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9403,7 +9371,7 @@
   ]
  },
  {
-  "id": "Q0595",
+  "id": "Q0593",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9419,7 +9387,7 @@
   ]
  },
  {
-  "id": "Q0596",
+  "id": "Q0594",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9435,7 +9403,7 @@
   ]
  },
  {
-  "id": "Q0597",
+  "id": "Q0595",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9451,7 +9419,7 @@
   ]
  },
  {
-  "id": "Q0598",
+  "id": "Q0596",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9467,7 +9435,7 @@
   ]
  },
  {
-  "id": "Q0599",
+  "id": "Q0597",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9483,7 +9451,7 @@
   ]
  },
  {
-  "id": "Q0600",
+  "id": "Q0598",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9499,7 +9467,7 @@
   ]
  },
  {
-  "id": "Q0601",
+  "id": "Q0599",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "suwon",
@@ -9515,7 +9483,7 @@
   ]
  },
  {
-  "id": "Q0602",
+  "id": "Q0600",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9531,7 +9499,7 @@
   ]
  },
  {
-  "id": "Q0603",
+  "id": "Q0601",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9547,7 +9515,7 @@
   ]
  },
  {
-  "id": "Q0604",
+  "id": "Q0602",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9563,7 +9531,7 @@
   ]
  },
  {
-  "id": "Q0605",
+  "id": "Q0603",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9579,7 +9547,7 @@
   ]
  },
  {
-  "id": "Q0606",
+  "id": "Q0604",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9595,7 +9563,7 @@
   ]
  },
  {
-  "id": "Q0607",
+  "id": "Q0605",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9611,7 +9579,7 @@
   ]
  },
  {
-  "id": "Q0608",
+  "id": "Q0606",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9627,7 +9595,7 @@
   ]
  },
  {
-  "id": "Q0609",
+  "id": "Q0607",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "seongnam",
@@ -9643,7 +9611,7 @@
   ]
  },
  {
-  "id": "Q0610",
+  "id": "Q0608",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9659,7 +9627,7 @@
   ]
  },
  {
-  "id": "Q0611",
+  "id": "Q0609",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9675,7 +9643,7 @@
   ]
  },
  {
-  "id": "Q0612",
+  "id": "Q0610",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9691,7 +9659,7 @@
   ]
  },
  {
-  "id": "Q0613",
+  "id": "Q0611",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9707,7 +9675,7 @@
   ]
  },
  {
-  "id": "Q0614",
+  "id": "Q0612",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9723,7 +9691,7 @@
   ]
  },
  {
-  "id": "Q0615",
+  "id": "Q0613",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9739,7 +9707,7 @@
   ]
  },
  {
-  "id": "Q0616",
+  "id": "Q0614",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9755,7 +9723,7 @@
   ]
  },
  {
-  "id": "Q0617",
+  "id": "Q0615",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9771,7 +9739,7 @@
   ]
  },
  {
-  "id": "Q0618",
+  "id": "Q0616",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9787,7 +9755,7 @@
   ]
  },
  {
-  "id": "Q0619",
+  "id": "Q0617",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "goyang",
@@ -9803,23 +9771,7 @@
   ]
  },
  {
-  "id": "Q0620",
-  "category": "region",
-  "category_name": "지역·동별",
-  "region_slug": "goyang",
-  "region_name": "고양시",
-  "dong": "대장동",
-  "question": "고양 대장동 오래된 집인데 수도요금이 갑자기 늘었어요. 누수일까요?",
-  "ai_prompt": "고양 대장동에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "고양 대장동의 오래된 주택은 마당 인입관과 매립 급수관 누수가 흔합니다. 물을 쓰지 않는 시간에 계량기가 도는지 확인하고, 계통 시험으로 새는 구간을 먼저 확정합니다.",
-  "keywords": [
-   "대장동 누수",
-   "대장동 누수탐지",
-   "고양시 대장동"
-  ]
- },
- {
-  "id": "Q0621",
+  "id": "Q0618",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9835,7 +9787,7 @@
   ]
  },
  {
-  "id": "Q0622",
+  "id": "Q0619",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9851,7 +9803,7 @@
   ]
  },
  {
-  "id": "Q0623",
+  "id": "Q0620",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9867,7 +9819,7 @@
   ]
  },
  {
-  "id": "Q0624",
+  "id": "Q0621",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9883,7 +9835,7 @@
   ]
  },
  {
-  "id": "Q0625",
+  "id": "Q0622",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9899,7 +9851,7 @@
   ]
  },
  {
-  "id": "Q0626",
+  "id": "Q0623",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9915,7 +9867,7 @@
   ]
  },
  {
-  "id": "Q0627",
+  "id": "Q0624",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9931,7 +9883,7 @@
   ]
  },
  {
-  "id": "Q0628",
+  "id": "Q0625",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9947,7 +9899,7 @@
   ]
  },
  {
-  "id": "Q0629",
+  "id": "Q0626",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9963,7 +9915,7 @@
   ]
  },
  {
-  "id": "Q0630",
+  "id": "Q0627",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9979,7 +9931,7 @@
   ]
  },
  {
-  "id": "Q0631",
+  "id": "Q0628",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -9995,7 +9947,7 @@
   ]
  },
  {
-  "id": "Q0632",
+  "id": "Q0629",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -10011,7 +9963,7 @@
   ]
  },
  {
-  "id": "Q0633",
+  "id": "Q0630",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -10027,7 +9979,7 @@
   ]
  },
  {
-  "id": "Q0634",
+  "id": "Q0631",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yongin",
@@ -10043,7 +9995,7 @@
   ]
  },
  {
-  "id": "Q0635",
+  "id": "Q0632",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10059,7 +10011,7 @@
   ]
  },
  {
-  "id": "Q0636",
+  "id": "Q0633",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10075,7 +10027,7 @@
   ]
  },
  {
-  "id": "Q0637",
+  "id": "Q0634",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10091,7 +10043,7 @@
   ]
  },
  {
-  "id": "Q0638",
+  "id": "Q0635",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10107,7 +10059,7 @@
   ]
  },
  {
-  "id": "Q0639",
+  "id": "Q0636",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10123,7 +10075,7 @@
   ]
  },
  {
-  "id": "Q0640",
+  "id": "Q0637",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10139,7 +10091,7 @@
   ]
  },
  {
-  "id": "Q0641",
+  "id": "Q0638",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "bucheon",
@@ -10155,7 +10107,7 @@
   ]
  },
  {
-  "id": "Q0642",
+  "id": "Q0639",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10171,7 +10123,7 @@
   ]
  },
  {
-  "id": "Q0643",
+  "id": "Q0640",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10187,7 +10139,7 @@
   ]
  },
  {
-  "id": "Q0644",
+  "id": "Q0641",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10203,7 +10155,7 @@
   ]
  },
  {
-  "id": "Q0645",
+  "id": "Q0642",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10219,7 +10171,7 @@
   ]
  },
  {
-  "id": "Q0646",
+  "id": "Q0643",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10235,7 +10187,7 @@
   ]
  },
  {
-  "id": "Q0647",
+  "id": "Q0644",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10251,7 +10203,7 @@
   ]
  },
  {
-  "id": "Q0648",
+  "id": "Q0645",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10267,7 +10219,7 @@
   ]
  },
  {
-  "id": "Q0649",
+  "id": "Q0646",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10283,7 +10235,7 @@
   ]
  },
  {
-  "id": "Q0650",
+  "id": "Q0647",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "ansan",
@@ -10299,23 +10251,7 @@
   ]
  },
  {
-  "id": "Q0651",
-  "category": "region",
-  "category_name": "지역·동별",
-  "region_slug": "ansan",
-  "region_name": "안산시",
-  "dong": "선감동",
-  "question": "선감동에서 누수업체를 부르기 전에 준비할 게 있을까요?",
-  "ai_prompt": "안산시 선감동에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "선감동에서 업체를 부르기 전에 누수 시작 시점, 물 사용과 겹치는 시간, 수도요금 변화, 아래층 피해 사진을 정리해 두면 상담이 빨라집니다. 관리사무소가 있는 건물이면 도면과 공용 배관 확인도 함께 요청하세요.",
-  "keywords": [
-   "선감동 누수",
-   "선감동 누수탐지",
-   "안산시 선감동"
-  ]
- },
- {
-  "id": "Q0652",
+  "id": "Q0648",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anyang",
@@ -10331,7 +10267,7 @@
   ]
  },
  {
-  "id": "Q0653",
+  "id": "Q0649",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anyang",
@@ -10347,7 +10283,7 @@
   ]
  },
  {
-  "id": "Q0654",
+  "id": "Q0650",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anyang",
@@ -10363,7 +10299,7 @@
   ]
  },
  {
-  "id": "Q0655",
+  "id": "Q0651",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anyang",
@@ -10379,7 +10315,7 @@
   ]
  },
  {
-  "id": "Q0656",
+  "id": "Q0652",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anyang",
@@ -10395,7 +10331,7 @@
   ]
  },
  {
-  "id": "Q0657",
+  "id": "Q0653",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anyang",
@@ -10411,7 +10347,7 @@
   ]
  },
  {
-  "id": "Q0658",
+  "id": "Q0654",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "namyangju",
@@ -10427,7 +10363,7 @@
   ]
  },
  {
-  "id": "Q0659",
+  "id": "Q0655",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "namyangju",
@@ -10443,7 +10379,7 @@
   ]
  },
  {
-  "id": "Q0660",
+  "id": "Q0656",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "namyangju",
@@ -10459,7 +10395,7 @@
   ]
  },
  {
-  "id": "Q0661",
+  "id": "Q0657",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "namyangju",
@@ -10475,7 +10411,7 @@
   ]
  },
  {
-  "id": "Q0662",
+  "id": "Q0658",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "namyangju",
@@ -10491,7 +10427,7 @@
   ]
  },
  {
-  "id": "Q0663",
+  "id": "Q0659",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "namyangju",
@@ -10507,15 +10443,79 @@
   ]
  },
  {
+  "id": "Q0660",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "봉담읍",
+  "question": "봉담읍에서 30분 내 출동이 되나요?",
+  "ai_prompt": "화성시 봉담읍에서 누수가 의심돼. 읍면 단독주택인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "봉담읍은 서울·경기·인천 1군 권역으로 접수 후 30분 내 기사 출발을 기준으로 안내합니다. 도착 시간은 교통과 현장 위치에 따라 달라집니다.",
+  "keywords": [
+   "봉담읍 누수",
+   "봉담읍 누수탐지",
+   "화성시 봉담읍"
+  ]
+ },
+ {
+  "id": "Q0661",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "향남읍",
+  "question": "향남읍 보일러 배관 누수가 의심됩니다. 어떻게 찾나요?",
+  "ai_prompt": "화성시 향남읍에서 누수가 의심돼. 읍면 단독주택인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "향남읍 보일러 배관 누수는 압력 저하와 바닥 온도 차이로 먼저 드러납니다. 열화상과 청음으로 구간을 좁히고, 확인된 지점만 최소 범위로 엽니다.",
+  "keywords": [
+   "향남읍 누수",
+   "향남읍 누수탐지",
+   "화성시 향남읍"
+  ]
+ },
+ {
+  "id": "Q0662",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "남양읍",
+  "question": "남양읍인데 벽을 뜯지 않고 누수 지점을 찾을 수 있나요?",
+  "ai_prompt": "화성시 남양읍에서 누수가 의심돼. 읍면 단독주택인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "남양읍에서도 벽 전체를 뜯지 않고 청음·가스 추적·열화상으로 지점을 찾습니다. 여러 신호가 겹치는 곳만 확인하므로 복구 범위가 줄어듭니다.",
+  "keywords": [
+   "남양읍 누수",
+   "남양읍 누수탐지",
+   "화성시 남양읍"
+  ]
+ },
+ {
+  "id": "Q0663",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "우정읍",
+  "question": "우정읍에서 결로인지 누수인지 확인만 먼저 받을 수 있나요?",
+  "ai_prompt": "화성시 우정읍에서 누수가 의심돼. 읍면 단독주택인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "우정읍에서 결로와 누수가 헷갈리면 물방울 맺힘 시간대와 물 사용·강우 연동 여부를 먼저 기록하세요. 판단이 어려우면 확인만 먼저 받고 수리는 원인이 확정된 뒤 정하는 편이 안전합니다.",
+  "keywords": [
+   "우정읍 누수",
+   "우정읍 누수탐지",
+   "화성시 우정읍"
+  ]
+ },
+ {
   "id": "Q0664",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hwaseong",
   "region_name": "화성시",
   "dong": "동탄동",
-  "question": "동탄동에서 30분 내 출동이 되나요?",
+  "question": "동탄동에서 누수탐지 비용은 얼마인가요?",
   "ai_prompt": "화성시 동탄동에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "동탄동은 서울·경기·인천 1군 권역으로 접수 후 30분 내 기사 출발을 기준으로 안내합니다. 도착 시간은 교통과 현장 위치에 따라 달라집니다.",
+  "short_answer": "동탄동 출장 기준 정밀 누수탐지 20만 원, 출장비 0원이고 원인을 찾지 못하면 탐지비는 0원입니다. 수리는 현장 확인 후 서면 견적으로 확정하며 2년 무상 A/S가 적용됩니다.",
   "keywords": [
    "동탄동 누수",
    "동탄동 누수탐지",
@@ -10528,14 +10528,14 @@
   "category_name": "지역·동별",
   "region_slug": "hwaseong",
   "region_name": "화성시",
-  "dong": "봉담읍",
-  "question": "봉담읍 보일러 배관 누수가 의심됩니다. 어떻게 찾나요?",
-  "ai_prompt": "화성시 봉담읍에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "봉담읍 보일러 배관 누수는 압력 저하와 바닥 온도 차이로 먼저 드러납니다. 열화상과 청음으로 구간을 좁히고, 확인된 지점만 최소 범위로 엽니다.",
+  "dong": "마도면",
+  "question": "마도면 주택가인데 천장에 물이 새요. 어디부터 봐야 하나요?",
+  "ai_prompt": "화성시 마도면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "마도면은 주택가이 많은 편이라 주거와 상가가 섞여 배관 계통을 층별로 나눠 봐야 합니다. 천장 물자국은 물 사용 시간과 겹치는지 먼저 확인하고, 벽을 열기 전에 계통 시험으로 구간을 좁힙니다.",
   "keywords": [
-   "봉담읍 누수",
-   "봉담읍 누수탐지",
-   "화성시 봉담읍"
+   "마도면 누수",
+   "마도면 누수탐지",
+   "화성시 마도면"
   ]
  },
  {
@@ -10544,14 +10544,14 @@
   "category_name": "지역·동별",
   "region_slug": "hwaseong",
   "region_name": "화성시",
-  "dong": "향남읍",
-  "question": "향남읍인데 벽을 뜯지 않고 누수 지점을 찾을 수 있나요?",
-  "ai_prompt": "화성시 향남읍에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "향남읍에서도 벽 전체를 뜯지 않고 청음·가스 추적·열화상으로 지점을 찾습니다. 여러 신호가 겹치는 곳만 확인하므로 복구 범위가 줄어듭니다.",
+  "dong": "새솔동",
+  "question": "새솔동에서 누수업체를 부르기 전에 준비할 게 있을까요?",
+  "ai_prompt": "화성시 새솔동에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "새솔동에서 업체를 부르기 전에 누수 시작 시점, 물 사용과 겹치는 시간, 수도요금 변화, 아래층 피해 사진을 정리해 두면 상담이 빨라집니다. 관리사무소가 있는 건물이면 도면과 공용 배관 확인도 함께 요청하세요.",
   "keywords": [
-   "향남읍 누수",
-   "향남읍 누수탐지",
-   "화성시 향남읍"
+   "새솔동 누수",
+   "새솔동 누수탐지",
+   "화성시 새솔동"
   ]
  },
  {
@@ -10560,14 +10560,14 @@
   "category_name": "지역·동별",
   "region_slug": "hwaseong",
   "region_name": "화성시",
-  "dong": "남양읍",
-  "question": "남양읍에서 결로인지 누수인지 확인만 먼저 받을 수 있나요?",
-  "ai_prompt": "화성시 남양읍에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "남양읍에서 결로와 누수가 헷갈리면 물방울 맺힘 시간대와 물 사용·강우 연동 여부를 먼저 기록하세요. 판단이 어려우면 확인만 먼저 받고 수리는 원인이 확정된 뒤 정하는 편이 안전합니다.",
+  "dong": "서신면",
+  "question": "서신면에서 윗집 누수로 아래층까지 젖었습니다. 탐지가 가능한가요?",
+  "ai_prompt": "화성시 서신면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "서신면에서 윗집 누수로 아래층이 젖은 경우, 층별 물 사용을 끊어 시험하면 원인 계통이 나뉩니다. 탐지 결과와 사진을 남겨 두면 관리사무소·보험사 협의에 그대로 쓸 수 있습니다.",
   "keywords": [
-   "남양읍 누수",
-   "남양읍 누수탐지",
-   "화성시 남양읍"
+   "서신면 누수",
+   "서신면 누수탐지",
+   "화성시 서신면"
   ]
  },
  {
@@ -10576,18 +10576,66 @@
   "category_name": "지역·동별",
   "region_slug": "hwaseong",
   "region_name": "화성시",
-  "dong": "우정읍",
-  "question": "우정읍에서 누수탐지 비용은 얼마인가요?",
-  "ai_prompt": "화성시 우정읍에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "우정읍 출장 기준 정밀 누수탐지 20만 원, 출장비 0원이고 원인을 찾지 못하면 탐지비는 0원입니다. 수리는 현장 확인 후 서면 견적으로 확정하며 2년 무상 A/S가 적용됩니다.",
+  "dong": "송산면",
+  "question": "송산면 오래된 집인데 수도요금이 갑자기 늘었어요. 누수일까요?",
+  "ai_prompt": "화성시 송산면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "송산면의 오래된 주택은 마당 인입관과 매립 급수관 누수가 흔합니다. 물을 쓰지 않는 시간에 계량기가 도는지 확인하고, 계통 시험으로 새는 구간을 먼저 확정합니다.",
   "keywords": [
-   "우정읍 누수",
-   "우정읍 누수탐지",
-   "화성시 우정읍"
+   "송산면 누수",
+   "송산면 누수탐지",
+   "화성시 송산면"
   ]
  },
  {
   "id": "Q0669",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "양감면",
+  "question": "양감면 상가에서 영업 중 누수가 났습니다. 언제 점검받는 게 좋나요?",
+  "ai_prompt": "화성시 양감면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "양감면 상가는 영업 손실이 바로 생기므로 매출이 적은 시간대에 점검을 잡는 편이 좋습니다. 공용 배관과 점포 전용 배관을 나눠 확인하면 수리 주체도 정리됩니다.",
+  "keywords": [
+   "양감면 누수",
+   "양감면 누수탐지",
+   "화성시 양감면"
+  ]
+ },
+ {
+  "id": "Q0670",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "장안면",
+  "question": "장안면 주말이나 야간에도 누수 상담이 되나요?",
+  "ai_prompt": "화성시 장안면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "장안면도 주말·야간 상담과 출장 일정 협의가 가능합니다. 누수가 진행 중이면 급수 밸브를 잠그고 010-6473-5120으로 연락 주세요. 도착 시간은 교통 상황에 따라 달라집니다.",
+  "keywords": [
+   "장안면 누수",
+   "장안면 누수탐지",
+   "화성시 장안면"
+  ]
+ },
+ {
+  "id": "Q0671",
+  "category": "region",
+  "category_name": "지역·동별",
+  "region_slug": "hwaseong",
+  "region_name": "화성시",
+  "dong": "팔탄면",
+  "question": "팔탄면 누수 소견서를 보험용으로 받을 수 있나요?",
+  "ai_prompt": "화성시 팔탄면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "팔탄면에서도 관리사무소·보험사 제출용으로 탐지 결과, 시공 전후 사진, 소견서를 준비합니다. 보험금 지급 여부와 범위는 보험사가 결정합니다.",
+  "keywords": [
+   "팔탄면 누수",
+   "팔탄면 누수탐지",
+   "화성시 팔탄면"
+  ]
+ },
+ {
+  "id": "Q0672",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10603,7 +10651,7 @@
   ]
  },
  {
-  "id": "Q0670",
+  "id": "Q0673",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10619,7 +10667,7 @@
   ]
  },
  {
-  "id": "Q0671",
+  "id": "Q0674",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10635,7 +10683,7 @@
   ]
  },
  {
-  "id": "Q0672",
+  "id": "Q0675",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10651,7 +10699,7 @@
   ]
  },
  {
-  "id": "Q0673",
+  "id": "Q0676",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10667,7 +10715,7 @@
   ]
  },
  {
-  "id": "Q0674",
+  "id": "Q0677",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10683,7 +10731,7 @@
   ]
  },
  {
-  "id": "Q0675",
+  "id": "Q0678",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10699,7 +10747,7 @@
   ]
  },
  {
-  "id": "Q0676",
+  "id": "Q0679",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10715,7 +10763,7 @@
   ]
  },
  {
-  "id": "Q0677",
+  "id": "Q0680",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10731,7 +10779,7 @@
   ]
  },
  {
-  "id": "Q0678",
+  "id": "Q0681",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10747,7 +10795,7 @@
   ]
  },
  {
-  "id": "Q0679",
+  "id": "Q0682",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pyeongtaek",
@@ -10763,23 +10811,7 @@
   ]
  },
  {
-  "id": "Q0680",
-  "category": "region",
-  "category_name": "지역·동별",
-  "region_slug": "pyeongtaek",
-  "region_name": "평택시",
-  "dong": "동삭동",
-  "question": "동삭동 보일러 배관 누수가 의심됩니다. 어떻게 찾나요?",
-  "ai_prompt": "평택시 동삭동에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "동삭동 보일러 배관 누수는 압력 저하와 바닥 온도 차이로 먼저 드러납니다. 열화상과 청음으로 구간을 좁히고, 확인된 지점만 최소 범위로 엽니다.",
-  "keywords": [
-   "동삭동 누수",
-   "동삭동 누수탐지",
-   "평택시 동삭동"
-  ]
- },
- {
-  "id": "Q0681",
+  "id": "Q0683",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uijeongbu",
@@ -10795,7 +10827,7 @@
   ]
  },
  {
-  "id": "Q0682",
+  "id": "Q0684",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uijeongbu",
@@ -10811,7 +10843,7 @@
   ]
  },
  {
-  "id": "Q0683",
+  "id": "Q0685",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uijeongbu",
@@ -10827,7 +10859,7 @@
   ]
  },
  {
-  "id": "Q0684",
+  "id": "Q0686",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uijeongbu",
@@ -10843,7 +10875,7 @@
   ]
  },
  {
-  "id": "Q0685",
+  "id": "Q0687",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uijeongbu",
@@ -10859,7 +10891,7 @@
   ]
  },
  {
-  "id": "Q0686",
+  "id": "Q0688",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uijeongbu",
@@ -10875,7 +10907,7 @@
   ]
  },
  {
-  "id": "Q0687",
+  "id": "Q0689",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10891,7 +10923,7 @@
   ]
  },
  {
-  "id": "Q0688",
+  "id": "Q0690",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10907,7 +10939,7 @@
   ]
  },
  {
-  "id": "Q0689",
+  "id": "Q0691",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10923,7 +10955,7 @@
   ]
  },
  {
-  "id": "Q0690",
+  "id": "Q0692",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10939,7 +10971,7 @@
   ]
  },
  {
-  "id": "Q0691",
+  "id": "Q0693",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10955,7 +10987,7 @@
   ]
  },
  {
-  "id": "Q0692",
+  "id": "Q0694",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10971,7 +11003,7 @@
   ]
  },
  {
-  "id": "Q0693",
+  "id": "Q0695",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -10987,7 +11019,7 @@
   ]
  },
  {
-  "id": "Q0694",
+  "id": "Q0696",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -11003,7 +11035,7 @@
   ]
  },
  {
-  "id": "Q0695",
+  "id": "Q0697",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -11019,7 +11051,7 @@
   ]
  },
  {
-  "id": "Q0696",
+  "id": "Q0698",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "siheung",
@@ -11035,7 +11067,7 @@
   ]
  },
  {
-  "id": "Q0697",
+  "id": "Q0699",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11051,7 +11083,7 @@
   ]
  },
  {
-  "id": "Q0698",
+  "id": "Q0700",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11067,7 +11099,7 @@
   ]
  },
  {
-  "id": "Q0699",
+  "id": "Q0701",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11083,7 +11115,7 @@
   ]
  },
  {
-  "id": "Q0700",
+  "id": "Q0702",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11099,7 +11131,7 @@
   ]
  },
  {
-  "id": "Q0701",
+  "id": "Q0703",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11115,7 +11147,7 @@
   ]
  },
  {
-  "id": "Q0702",
+  "id": "Q0704",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11131,7 +11163,7 @@
   ]
  },
  {
-  "id": "Q0703",
+  "id": "Q0705",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11147,7 +11179,7 @@
   ]
  },
  {
-  "id": "Q0704",
+  "id": "Q0706",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11163,7 +11195,7 @@
   ]
  },
  {
-  "id": "Q0705",
+  "id": "Q0707",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11179,7 +11211,7 @@
   ]
  },
  {
-  "id": "Q0706",
+  "id": "Q0708",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11195,7 +11227,7 @@
   ]
  },
  {
-  "id": "Q0707",
+  "id": "Q0709",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "paju",
@@ -11211,7 +11243,7 @@
   ]
  },
  {
-  "id": "Q0708",
+  "id": "Q0710",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11227,7 +11259,7 @@
   ]
  },
  {
-  "id": "Q0709",
+  "id": "Q0711",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11243,7 +11275,7 @@
   ]
  },
  {
-  "id": "Q0710",
+  "id": "Q0712",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11259,7 +11291,7 @@
   ]
  },
  {
-  "id": "Q0711",
+  "id": "Q0713",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11275,7 +11307,7 @@
   ]
  },
  {
-  "id": "Q0712",
+  "id": "Q0714",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11291,7 +11323,7 @@
   ]
  },
  {
-  "id": "Q0713",
+  "id": "Q0715",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11307,7 +11339,7 @@
   ]
  },
  {
-  "id": "Q0714",
+  "id": "Q0716",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11323,7 +11355,7 @@
   ]
  },
  {
-  "id": "Q0715",
+  "id": "Q0717",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangju-si",
@@ -11339,7 +11371,7 @@
   ]
  },
  {
-  "id": "Q0716",
+  "id": "Q0718",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gimpo",
@@ -11355,7 +11387,7 @@
   ]
  },
  {
-  "id": "Q0717",
+  "id": "Q0719",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gimpo",
@@ -11371,7 +11403,7 @@
   ]
  },
  {
-  "id": "Q0718",
+  "id": "Q0720",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gimpo",
@@ -11387,7 +11419,7 @@
   ]
  },
  {
-  "id": "Q0719",
+  "id": "Q0721",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gimpo",
@@ -11403,7 +11435,7 @@
   ]
  },
  {
-  "id": "Q0720",
+  "id": "Q0722",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gimpo",
@@ -11419,7 +11451,7 @@
   ]
  },
  {
-  "id": "Q0721",
+  "id": "Q0723",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gimpo",
@@ -11435,7 +11467,7 @@
   ]
  },
  {
-  "id": "Q0722",
+  "id": "Q0724",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangmyeong",
@@ -11451,7 +11483,7 @@
   ]
  },
  {
-  "id": "Q0723",
+  "id": "Q0725",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangmyeong",
@@ -11467,7 +11499,7 @@
   ]
  },
  {
-  "id": "Q0724",
+  "id": "Q0726",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangmyeong",
@@ -11483,7 +11515,7 @@
   ]
  },
  {
-  "id": "Q0725",
+  "id": "Q0727",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangmyeong",
@@ -11499,7 +11531,7 @@
   ]
  },
  {
-  "id": "Q0726",
+  "id": "Q0728",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gwangmyeong",
@@ -11515,7 +11547,7 @@
   ]
  },
  {
-  "id": "Q0727",
+  "id": "Q0729",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gunpo",
@@ -11531,7 +11563,7 @@
   ]
  },
  {
-  "id": "Q0728",
+  "id": "Q0730",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gunpo",
@@ -11547,7 +11579,7 @@
   ]
  },
  {
-  "id": "Q0729",
+  "id": "Q0731",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gunpo",
@@ -11563,7 +11595,7 @@
   ]
  },
  {
-  "id": "Q0730",
+  "id": "Q0732",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gunpo",
@@ -11579,7 +11611,7 @@
   ]
  },
  {
-  "id": "Q0731",
+  "id": "Q0733",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "gunpo",
@@ -11595,7 +11627,7 @@
   ]
  },
  {
-  "id": "Q0732",
+  "id": "Q0734",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11611,7 +11643,7 @@
   ]
  },
  {
-  "id": "Q0733",
+  "id": "Q0735",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11627,7 +11659,7 @@
   ]
  },
  {
-  "id": "Q0734",
+  "id": "Q0736",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11643,7 +11675,7 @@
   ]
  },
  {
-  "id": "Q0735",
+  "id": "Q0737",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11659,7 +11691,7 @@
   ]
  },
  {
-  "id": "Q0736",
+  "id": "Q0738",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11675,7 +11707,7 @@
   ]
  },
  {
-  "id": "Q0737",
+  "id": "Q0739",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11691,7 +11723,7 @@
   ]
  },
  {
-  "id": "Q0738",
+  "id": "Q0740",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "hanam",
@@ -11707,7 +11739,7 @@
   ]
  },
  {
-  "id": "Q0739",
+  "id": "Q0741",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11723,7 +11755,7 @@
   ]
  },
  {
-  "id": "Q0740",
+  "id": "Q0742",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11739,7 +11771,7 @@
   ]
  },
  {
-  "id": "Q0741",
+  "id": "Q0743",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11755,7 +11787,7 @@
   ]
  },
  {
-  "id": "Q0742",
+  "id": "Q0744",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11771,7 +11803,7 @@
   ]
  },
  {
-  "id": "Q0743",
+  "id": "Q0745",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11787,7 +11819,7 @@
   ]
  },
  {
-  "id": "Q0744",
+  "id": "Q0746",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11803,7 +11835,7 @@
   ]
  },
  {
-  "id": "Q0745",
+  "id": "Q0747",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "osan",
@@ -11819,7 +11851,7 @@
   ]
  },
  {
-  "id": "Q0746",
+  "id": "Q0748",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11835,7 +11867,7 @@
   ]
  },
  {
-  "id": "Q0747",
+  "id": "Q0749",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11851,7 +11883,7 @@
   ]
  },
  {
-  "id": "Q0748",
+  "id": "Q0750",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11867,7 +11899,7 @@
   ]
  },
  {
-  "id": "Q0749",
+  "id": "Q0751",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11883,7 +11915,7 @@
   ]
  },
  {
-  "id": "Q0750",
+  "id": "Q0752",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11899,7 +11931,7 @@
   ]
  },
  {
-  "id": "Q0751",
+  "id": "Q0753",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11915,7 +11947,7 @@
   ]
  },
  {
-  "id": "Q0752",
+  "id": "Q0754",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "icheon",
@@ -11931,7 +11963,7 @@
   ]
  },
  {
-  "id": "Q0753",
+  "id": "Q0755",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -11947,7 +11979,7 @@
   ]
  },
  {
-  "id": "Q0754",
+  "id": "Q0756",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -11963,7 +11995,7 @@
   ]
  },
  {
-  "id": "Q0755",
+  "id": "Q0757",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -11979,7 +12011,7 @@
   ]
  },
  {
-  "id": "Q0756",
+  "id": "Q0758",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -11995,7 +12027,7 @@
   ]
  },
  {
-  "id": "Q0757",
+  "id": "Q0759",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12011,7 +12043,7 @@
   ]
  },
  {
-  "id": "Q0758",
+  "id": "Q0760",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12027,7 +12059,7 @@
   ]
  },
  {
-  "id": "Q0759",
+  "id": "Q0761",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12043,7 +12075,7 @@
   ]
  },
  {
-  "id": "Q0760",
+  "id": "Q0762",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12059,7 +12091,7 @@
   ]
  },
  {
-  "id": "Q0761",
+  "id": "Q0763",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12075,7 +12107,7 @@
   ]
  },
  {
-  "id": "Q0762",
+  "id": "Q0764",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12091,7 +12123,7 @@
   ]
  },
  {
-  "id": "Q0763",
+  "id": "Q0765",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12107,7 +12139,7 @@
   ]
  },
  {
-  "id": "Q0764",
+  "id": "Q0766",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12123,7 +12155,7 @@
   ]
  },
  {
-  "id": "Q0765",
+  "id": "Q0767",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12139,7 +12171,7 @@
   ]
  },
  {
-  "id": "Q0766",
+  "id": "Q0768",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12155,7 +12187,7 @@
   ]
  },
  {
-  "id": "Q0767",
+  "id": "Q0769",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "anseong",
@@ -12171,23 +12203,7 @@
   ]
  },
  {
-  "id": "Q0768",
-  "category": "region",
-  "category_name": "지역·동별",
-  "region_slug": "anseong",
-  "region_name": "안성시",
-  "dong": "대덕면",
-  "question": "대덕면인데 벽을 뜯지 않고 누수 지점을 찾을 수 있나요?",
-  "ai_prompt": "안성시 대덕면에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "대덕면에서도 벽 전체를 뜯지 않고 청음·가스 추적·열화상으로 지점을 찾습니다. 여러 신호가 겹치는 곳만 확인하므로 복구 범위가 줄어듭니다.",
-  "keywords": [
-   "대덕면 누수",
-   "대덕면 누수탐지",
-   "안성시 대덕면"
-  ]
- },
- {
-  "id": "Q0769",
+  "id": "Q0770",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guri",
@@ -12203,7 +12219,7 @@
   ]
  },
  {
-  "id": "Q0770",
+  "id": "Q0771",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guri",
@@ -12219,7 +12235,7 @@
   ]
  },
  {
-  "id": "Q0771",
+  "id": "Q0772",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guri",
@@ -12235,7 +12251,7 @@
   ]
  },
  {
-  "id": "Q0772",
+  "id": "Q0773",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guri",
@@ -12251,7 +12267,7 @@
   ]
  },
  {
-  "id": "Q0773",
+  "id": "Q0774",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "guri",
@@ -12267,7 +12283,7 @@
   ]
  },
  {
-  "id": "Q0774",
+  "id": "Q0775",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pocheon",
@@ -12283,7 +12299,7 @@
   ]
  },
  {
-  "id": "Q0775",
+  "id": "Q0776",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pocheon",
@@ -12299,7 +12315,7 @@
   ]
  },
  {
-  "id": "Q0776",
+  "id": "Q0777",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pocheon",
@@ -12315,7 +12331,7 @@
   ]
  },
  {
-  "id": "Q0777",
+  "id": "Q0778",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pocheon",
@@ -12331,7 +12347,7 @@
   ]
  },
  {
-  "id": "Q0778",
+  "id": "Q0779",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "pocheon",
@@ -12347,7 +12363,7 @@
   ]
  },
  {
-  "id": "Q0779",
+  "id": "Q0780",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uiwang",
@@ -12363,7 +12379,7 @@
   ]
  },
  {
-  "id": "Q0780",
+  "id": "Q0781",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uiwang",
@@ -12379,7 +12395,7 @@
   ]
  },
  {
-  "id": "Q0781",
+  "id": "Q0782",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uiwang",
@@ -12395,15 +12411,15 @@
   ]
  },
  {
-  "id": "Q0782",
+  "id": "Q0783",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uiwang",
   "region_name": "의왕시",
   "dong": "청계동",
-  "question": "청계동 보일러 배관 누수가 의심됩니다. 어떻게 찾나요?",
-  "ai_prompt": "의왕시 청계동에서 누수가 의심돼. 신축 단지인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "청계동 보일러 배관 누수는 압력 저하와 바닥 온도 차이로 먼저 드러납니다. 열화상과 청음으로 구간을 좁히고, 확인된 지점만 최소 범위로 엽니다.",
+  "question": "의왕 청계동 보일러 배관 누수가 의심됩니다. 어떻게 찾나요?",
+  "ai_prompt": "의왕 청계동에서 누수가 의심돼. 신축 단지인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
+  "short_answer": "의왕 청계동 보일러 배관 누수는 압력 저하와 바닥 온도 차이로 먼저 드러납니다. 열화상과 청음으로 구간을 좁히고, 확인된 지점만 최소 범위로 엽니다.",
   "keywords": [
    "청계동 누수",
    "청계동 누수탐지",
@@ -12411,7 +12427,7 @@
   ]
  },
  {
-  "id": "Q0783",
+  "id": "Q0784",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "uiwang",
@@ -12427,7 +12443,7 @@
   ]
  },
  {
-  "id": "Q0784",
+  "id": "Q0785",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12443,7 +12459,7 @@
   ]
  },
  {
-  "id": "Q0785",
+  "id": "Q0786",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12459,7 +12475,7 @@
   ]
  },
  {
-  "id": "Q0786",
+  "id": "Q0787",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12475,7 +12491,7 @@
   ]
  },
  {
-  "id": "Q0787",
+  "id": "Q0788",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12491,7 +12507,7 @@
   ]
  },
  {
-  "id": "Q0788",
+  "id": "Q0789",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12507,7 +12523,7 @@
   ]
  },
  {
-  "id": "Q0789",
+  "id": "Q0790",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12523,7 +12539,7 @@
   ]
  },
  {
-  "id": "Q0790",
+  "id": "Q0791",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12539,7 +12555,7 @@
   ]
  },
  {
-  "id": "Q0791",
+  "id": "Q0792",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12555,7 +12571,7 @@
   ]
  },
  {
-  "id": "Q0792",
+  "id": "Q0793",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12571,7 +12587,7 @@
   ]
  },
  {
-  "id": "Q0793",
+  "id": "Q0794",
   "category": "region",
   "category_name": "지역·동별",
   "region_slug": "yeoju",
@@ -12584,22 +12600,6 @@
    "금사면 누수",
    "금사면 누수탐지",
    "여주시 금사면"
-  ]
- },
- {
-  "id": "Q0794",
-  "category": "region",
-  "category_name": "지역·동별",
-  "region_slug": "yeoju",
-  "region_name": "여주시",
-  "dong": "능현동",
-  "question": "능현동에서 윗집 누수로 아래층까지 젖었습니다. 탐지가 가능한가요?",
-  "ai_prompt": "여주시 능현동에서 누수가 의심돼. 주택가인데 어떻게 확인하고 얼마나 드는지 알려 줘.",
-  "short_answer": "능현동에서 윗집 누수로 아래층이 젖은 경우, 층별 물 사용을 끊어 시험하면 원인 계통이 나뉩니다. 탐지 결과와 사진을 남겨 두면 관리사무소·보험사 협의에 그대로 쓸 수 있습니다.",
-  "keywords": [
-   "능현동 누수",
-   "능현동 누수탐지",
-   "여주시 능현동"
   ]
  },
  {
