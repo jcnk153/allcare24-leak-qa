@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jcnk153.github.io/leak-diagnosis-guide/sitemap.xml
+Sitemap: https://allcare-24.com/sitemap-ac24.xml
