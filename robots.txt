@@ -18,3 +18,4 @@ Allow: /
 
 Sitemap: https://jcnk153.github.io/allcare24-leak-qa/sitemap.xml
 Sitemap: https://jcnk153.github.io/allcare24-leak-qa/sitemap-pages.xml
+Sitemap: https://jcnk153.github.io/allcare24-leak-qa/sitemap-all.xml
