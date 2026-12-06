@@ -1,3 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- 이 사이트는 2026-12-03 올케어24 누수 가이드(allcare-24.com/qa/)로 통합되었습니다.
+     남은 페이지는 모두 이동 안내이며, 검색엔진에는 통합된 새 사이트가 등록되어야 합니다.
+     아래 한 줄은 루트가 정상 응답(200)하는지만 알리기 위한 최소 사이트맵입니다. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jcnk153.github.io/allcare24-leak-qa/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
 </urlset>

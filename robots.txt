@@ -1,4 +1,6 @@
+# 이 경로의 robots.txt는 검색엔진이 읽지 않습니다(호스트 루트가 아님).
+# 실제 규칙은 https://jcnk153.github.io/robots.txt 를 따릅니다.
 User-agent: *
 Allow: /
 
-Sitemap: https://allcare-24.com/sitemap-ac24.xml
+Sitemap: https://jcnk153.github.io/allcare24-leak-qa/sitemap.xml
